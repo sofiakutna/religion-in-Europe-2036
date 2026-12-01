@@ -1,0 +1,13 @@
+dimension,wave,year,observed,fitted,diff
+believing,2,1990,69.1,69.3,0.1
+believing,3,1999,67.9,66.1,-1.8
+believing,4,2008,63.3,64.6,1.2
+believing,5,2017,63.3,63.4,0.1
+belonging,2,1990,79.0,79.4,0.4
+belonging,3,1999,76.6,74.6,-2.0
+belonging,4,2008,72.7,70.8,-1.9
+belonging,5,2017,64.1,66.7,2.6
+practice,2,1990,30.4,30.9,0.4
+practice,3,1999,30.0,25.9,-4.1
+practice,4,2008,21.2,23.2,1.9
+practice,5,2017,19.6,20.4,0.8
